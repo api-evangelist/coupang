@@ -1,4 +1,4 @@
-# Coupang (coupang)
+# Coupang
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,56 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Coupang is a South Korean e-commerce company offering rapid delivery of a wide range of products including groceries, electronics, fashion, and household goods through its mobile app and website. Coupang exposes an Open API for marketplace sellers (vendors) to integrate product catalog, order, return, cancellation, settlement, and inquiry workflows.
+Coupang is a South Korean e-commerce company offering rapid delivery of a wide range of products including groceries, electronics, fashion, and household goods through its mobile app and website. Coupang exposes an Open API platform for marketplace sellers (vendors) to integrate product catalog, order, return, cancellation, settlement, and inquiry workflows.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/coupang/refs/heads/main/apis.yml)
+**Areas:** Cancellation · E-Commerce · South Korea · Marketplace · OpenAPI · Order · Product · Returns · Sellers · Settlement · Vendors
 
-## Scope
+## Coupang on APIs.io
 
-- **Type:** Index
-- **Position:** Consuming
-- **Access:** 3rd-Party
-- **x-type:** company
+Everything profiled for Coupang is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coupang/](https://apis.io/providers/coupang/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (1)
 
-- Cancellations, E-commerce, Korea, Marketplace, Open API, Orders, Products, Returns, Sellers, Settlement, Vendors
+- [Coupang Open API](https://apis.io/apis/coupang/coupang-open-api/) — The Coupang Open API is a RESTful seller (vendor) API for managing the full marketplace lifecycle including product catalog creation, order processing,…
 
-## Timestamps
+### Published properties
 
-- **Created:** 2024-01-01
-- **Modified:** 2026-04-28
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Security (2)
 
-### Coupang Open API
+Authentication, trust centre, and vulnerability disclosure.
 
-A RESTful seller (vendor) API for managing the full marketplace lifecycle including product catalog creation, order processing, return and cancellation handling, settlement queries, and customer inquiries. Authentication uses HMAC-signed Authorization headers with an X-Requested-By header, issued via the WING seller portal.
+- [Coupang Domain Security](https://apis.io/security/coupang/coupang-domain-security/)
+- [Coupang Vulnerability Disclosure](https://apis.io/security/coupang/coupang-vulnerability-disclosure/)
 
-**Human URL:** https://developers.coupangcorp.com/
-**Base URL:** `https://api-gateway.coupang.com`
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Documentation](https://developers.coupangcorp.com/)
-- [Getting Started](https://developers.coupangcorp.com/hc/en-us/articles/360033917473-Coupang-OPEN-API)
-- [Product API](https://developers.coupangcorp.com/hc/en-us/sections/360004260614-Product-API)
-- [Return API](https://developers.coupangcorp.com/hc/en-us/sections/360004302273-Return-API)
-- [Settlement API](https://developers.coupangcorp.com/hc/en-us/articles/360034152213-Settlement-Detail-Query)
-- [Product Listing Guide](https://developers.coupangcorp.com/hc/en-us/articles/360034889893-OPEN-API-Product-Listing-Guide)
+- [Coupang Plans Pricing](https://apis.io/plans/coupang/coupang-plans-pricing/)
 
-## Common Properties
+#### Rate limits (1)
+
+Published request limits.
+
+- [Coupang Rate Limits](https://apis.io/rate-limits/coupang/coupang-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Coupang Finops](https://apis.io/finops/coupang/coupang-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.coupang.com)
-- [Developer Portal](https://developers.coupangcorp.com/)
-- [Seller Portal (WING)](https://wing.coupang.com/)
-- [About Coupang](https://www.aboutcoupang.com/)
-- [Terms of Service](https://www.coupang.com/np/policies/terms)
-- [Privacy Policy](https://www.coupang.com/np/policies/privacy)
-- [LinkedIn](https://www.linkedin.com/company/coupang)
+- [Terms of service](https://www.coupang.com/np/policies/terms)
+- [Privacy policy](https://www.coupang.com/np/policies/privacy)
+- [GitHub](https://github.com/coupang)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
+**Kin Score 20.6** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-**Email:** kin@apievangelist.com
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 28.9 |
+
+**Agent readiness 0.6** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/coupang/](https://apis.io/providers/coupang/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Coupang: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/coupang/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
