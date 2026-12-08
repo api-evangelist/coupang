@@ -110,22 +110,25 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.coupang.com)
+- [Documentation](https://developers.coupang.com/)
+- [Getting started](https://developers.coupang.com/ko/getting-started)
+- [Security](https://www.coupang.com/np/policies/vdp)
 - [Terms of service](https://www.coupang.com/np/policies/terms)
 - [Privacy policy](https://www.coupang.com/np/policies/privacy)
 - [GitHub](https://github.com/coupang)
 
 ## API Evangelist rating
 
-**Kin Score 20.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -150,6 +153,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
