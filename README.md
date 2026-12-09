@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Coupang is a South Korean e-commerce company offering rapid delivery of a wide range of products including groceries, electronics, fashion, and household goods through its mobile app and website. Coupang exposes an Open API platform for marketplace sellers (vendors) to integrate product catalog, order, return, cancellation, settlement, and inquiry workflows.
+Coupang is a leading South Korean e‑commerce platform that provides fast delivery of a broad assortment of goods, from groceries and electronics to fashion and household items, through its website and mobile applications.  The company also operates a seller‑focused Open API that enables marketplace vendors to manage product catalogs, orders, returns, cancellations, settlements and customer inquiries programmatically.  Coupang’s services span multiple Asian markets and emphasize rapid logistics, a customer‑centric experience, and a robust developer ecosystem for integration partners.
 
 **Areas:** Cancellation · E-Commerce · South Korea · Marketplace · OpenAPI · Order · Product · Returns · Sellers · Settlement · Vendors
 
@@ -72,18 +72,26 @@ Coupang is a South Korean e-commerce company offering rapid delivery of a wide r
 
 Everything profiled for Coupang is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coupang/](https://apis.io/providers/coupang/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Coupang Open API](https://apis.io/apis/coupang/coupang-open-api/) — The Coupang Open API is a RESTful seller (vendor) API for managing the full marketplace lifecycle including product catalog creation, order processing,…
+- [Coupang API](https://apis.io/apis/coupang/coupang-api/) — Coupang API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Coupang API Rules](https://apis.io/rules/coupang/coupang-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Coupang Authentication](https://apis.io/security/coupang/coupang-authentication/)
 - [Coupang Domain Security](https://apis.io/security/coupang/coupang-domain-security/)
 - [Coupang Vulnerability Disclosure](https://apis.io/security/coupang/coupang-vulnerability-disclosure/)
 
